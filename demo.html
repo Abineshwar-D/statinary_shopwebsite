@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    <title>statinary shop</title>
+</head>
+<style>
+    body{
+    background-color:hsla(0, 76%, 95%, 0.589);
+    padding-top: 30px;
+}
+.container-fluid{
+     background-color: rgba(255, 255, 255, 0.8);
+    opacity: 0.9;
+    padding-bottom: 10px;
+}
+.navbar-brand{
+    color: black; 
+    margin-left: 1%;
+}
+</style>
+<body>
+        <!-- this is nav bar at top  -->
+        <nav class="navbar navbar-expand-lg fixed-top p-0">
+  <div class="container-fluid">
+      <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDhUhzNdEDE9XuHdMk1A6OVi6alc5T457n3OC52p0tI5uGqhum" width="35px" height="35px"
+           alt="not show" style="margin-left: 10%;border-radius:14px;">
+    <a class="navbar-brand" href="#">PaperCraft</a>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#" style="color: black;font-size:14px;margin-left: 290px;margin-right: 10px;margin-top: 4px;">Shop</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"  style="color: black;font-size:14px;margin-left: 15px;margin-right: 10px;margin-top: 4px;">Categories</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true"  style="color: black;font-size:14px;margin-left: 10px;margin-right: 10px;margin-top: 4px;">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true"  style="color: black;font-size:14px;margin-left: 10px;margin-right: 10px;margin-top: 4px;">Contact</a>
+        </li>
+      </ul>
+      <!-- it is for register button -->
+      <button type="button" class="btn btn-outline-primary btn-sm" style="margin-right: 20px;margin-top: 5px;" data-bs-toggle="modal" data-bs-target="#staticRegister">Register</button>
+      <!-- it is for login button  -->
+      <button type="button" class="btn btn-outline-danger btn-sm"  style="margin-right: 40px;margin-top: 5px;" data-bs-toggle="modal" data-bs-target="#StaticLogin">login</button>
+    </div>
+  </div>
+</nav>
+
+       <!-- it is register model -->
+      <div class="modal fade" id="staticRegister" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-body">
+                  <form style="margin-left: 20px;margin-right: 20px;">
+            <center>
+                    <label style="font-size: large;margin-top: 10px;"><b>REGISTER FORM</b></label>
+            </center>
+
+           <!-- it is used for name  -->
+            <div class="form-group mt-4">
+    <label for="exampleInputPassword1"><b>Full Name</b></label>
+    <input type="text" class="form-control" id="exampleInputPassword1">
+  </div>
+
+            <!-- it is for emailid  -->
+  <div class="form-group mt-4" >
+    <label><b> Email address</b></label>
+    <input type="email" class="form-control">  
+  </div>
+
+  <!-- it is for password -->
+  <div class="form-group mt-4">
+    <label><b> Password</b></label>
+    <input type="password" class="form-control">
+  </div>
+
+      <!-- it is used for confrim password -->
+    <div class="form-group mt-4">
+    <label><b> Confrim Password</b></label>
+    <input type="password" class="form-control" >
+  </div>
+
+   <!-- it is used for Contact -->
+  <div class="form-group mt-4">
+    <label><b> Contact</b></label>
+    <input type="number" class="form-control" >
+  </div>
+
+  <!-- it is used for gender selection -->
+   <label style="margin-top: 20px;margin-bottom: 5px;"><b>Gender</b></label>
+   <div class="form-check">
+  <input class="form-check-input" type="radio"value="option1" name="Gender">
+  <label class="form-check-label">
+    Male
+  </label>
+  </div>
+  <div class="form-check">
+  <input class="form-check-input" type="radio"value="option2" name="Gender">
+  <label class="form-check-label">
+   Female
+  </label>
+  </div>
+
+  <!-- it is used for dob select -->
+  <div class="form-group mt-4">
+    <label><b> D.O.B</b></label>
+    <input type="date" class="form-control">
+  </div>
+
+    <!-- it is used for write address -->
+    <div class="form-group mt-4 mb-2">
+    <label><b> Address</b></label>
+    <textarea class="form-control "></textarea>
+  </div>
+
+   <!-- it is for select country -->
+   <div class="form-group mt-4">
+    <label><b>Country</b></label>
+   <select class="form-control">
+    <option>select option</option>
+     <option>India</option>
+   </select>
+  </div>
+
+   <!-- select profile -->
+   <div class="form-group mt-4 mb-2">
+    <label><b>Profile</b></label>
+    <input type="file" class="form-control">
+  </div>
+
+   <!-- submit button -->
+   <button class="btn btn-outline-primary mt-4 mb-4 ms-5">Submit</button>
+
+</form>
+                </div>   
+            </div>
+          </div>
+      </div>  
+
+      <!-- it is model for login -->
+
+      <div class="modal fade" id="StaticLogin">
+          <div class="modal-dialog">
+              <div class="modal-content">
+                  <div class="modal-body">
+          <form style="margin-left: 25px;margin-right: 25px;">
+            <center>
+                    <label style="font-size: large;margin-top: 10px;"><b>LOGIN FORM</b></label>
+            </center>
+
+            <!-- it is for emailid  -->
+  <div class="form-group mt-4" >
+    <label><b> Email address</b></label>
+    <input type="email" class="form-control">  
+  </div>
+
+  <!-- it is for password -->
+  <div class="form-group mt-4">
+    <label for="exampleInputPassword1"><b>Password</b></label>
+    <input type="password" class="form-control">
+  </div>
+
+      <!-- it is used for confrim password -->
+    <div class="form-group mt-4">
+    <label for="exampleInputPassword1"> <b> Confrim Password</b></label>
+    <input type="password" class="form-control" >
+  </div>
+
+   <!-- submit button -->
+    <div class="row">
+        <div class="col">
+             <button class="btn btn-outline-primary mt-4 mb-4 ms-5">Submit</button>
+        </div>
+        <!-- home button for navigated -->
+        <div class="col">
+            <a href="demo.html" class="btn btn-outline-primary mt-4" style="margin-left: 10px;">
+               home
+            </a>
+        </div>
+    </div>
+
+</form>
+    
+                  </div>
+              </div>
+          </div>
+      </div>
+
+     <!-- it is used for space  -->
+   <div style="height: 140px;"></div>
+
+       <!-- to creat a row for align -->
+   <div class="row">
+
+       <!-- contant of main page -->
+       <div class="col mt-8">
+       <p style="background-color: rgb(247, 205, 171);display: inline; margin-left: 120px;padding: 10px;border-radius: 20px;">Premium Quality Since 2020</p>
+       <h4 style="margin-left: 120px;margin-top: 35px;font-size: 60px;">Elevate Your Writing <br> Experience</h4>
+       <p style="margin-left: 120px;margin-top: 20px;font-size: 18px;">Discover our curated collection of premium notebooks, elegant <br> pens, and beautiful stationery essentials for the modern creative.</p>
+
+       <!-- it is two row button  -->
+       <div class="row">
+          <div class="col">
+            <button class="btn btn-dark mt-4" style="margin-left: 120px;">Shop collection -></button>
+          </div>
+          <div class="col" style="margin-right: 150px;">
+            <button class="btn btn-light mt-4" style="border-color: grey;"><b>View catalog</b></button>
+          </div>
+       </div>
+        <!-- Products number -->
+         <div class="row g-0">
+  <div class="col" style="margin-left: 120px;margin-top: 40px;">
+    <p class="mb-0" style="font-size:22px;">500+</p>
+    <p class="mb-0">Products</p>
+  </div>
+   <!-- Customers number -->
+  <div class="col" style="margin-top: 40px;margin-right: 100px;">
+    <p class="mb-0" style="font-size:22px;">10K+</p>
+    <p class="mb-0">Happy Customers</p>
+  </div>
+  <!-- rating number -->
+  <div class="col" style="margin-top: 40px;margin-right:150px ;">
+    <p class="mb-0" style="font-size:22px;">4.9★</p>
+    <p class="mb-0">Rating</p>
+  </div>
+</div>
+       </div>
+
+        <!-- it is the contant of card -->
+       <div class="col">
+            <img src="https://images.unsplash.com/photo-1598646543680-7acad2df2eb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxub3RlYm9vayUyMGRlc2slMjB3b3Jrc3BhY2V8ZW58MXx8fHwxNzYwMzE5MzAzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt=""
+            style="width: 600px;height: 500px; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);" class="card-img-top">
+       </div>
+
+   </div>
+    <!-- it is used for space  -->
+   <div style="height: 100px;"></div>
+
+
+    <!-- it is used for card align -->
+<div class="container mt-5">
+  <div class="row">
+          <!-- it is first card -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="card h-100">
+        <img src="https://images.unsplash.com/photo-1598646543680-7acad2df2eb4" 
+             class="card-img-top" alt="" style="height: 300px;">
+        <div class="card-body">
+          <h4 class="card-title">Premium Leather Notebook</h4>
+          <p class="card-text">Handcrafted leather cover with premium paper.</p>
+         <div class="row">
+              <div class="col" style="margin-top: 10px;">
+                 <h6>$24.99</h6>
+              </div>
+              <div class="col"  style="margin-top: 0px;">
+                   <a href="#" class="btn btn-dark ">Add card</a>
+              </div>
+          </div>  
+        </div>
+      </div>
+    </div>
+
+    <!-- it is used for second card -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="card h-100">
+        <img src="https://images.unsplash.com/photo-1587303988571-c5563c0bceab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmb3VudGFpbiUyMHBlbiUyMHdyaXRpbmd8ZW58MXx8fHwxNzYwMzE5MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+             class="card-img-top" alt="" style="height: 300px;">
+        <div class="card-body">
+          <h4 class="card-title">Fountain Pen Collection</h4>
+          <p class="card-text">Elegant writing instruments for professionals</p>
+         <div class="row">
+              <div class="col" style="margin-top: 30px;">
+                 <h6>$24.99</h6>
+              </div>
+              <div class="col"  style="margin-top: 20px;">
+                   <a href="#" class="btn btn-dark ">Add card</a>
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  <!-- it is third card -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="card h-100">
+        <img src="https://images.unsplash.com/photo-1670233169914-00a9ccb25f68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMHN0YXRpb25lcnl8ZW58MXx8fHwxNzYwMzE5MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+             class="card-img-top" alt="" style="height: 300px;">
+        <div class="card-body">
+          <h4 class="card-title">Colorful Sticky Notes Set</h4>
+          <p class="card-text">Vibrant colors to brighten your workspace</p>
+          <div class="row">
+              <div class="col" style="margin-top: 30px;">
+                 <h6>$24.99</h6>
+              </div>
+              <div class="col"  style="margin-top: 20px;">
+                   <a href="#" class="btn btn-dark ">Add card</a>
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- it is fourth card -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4">
+      <div class="card h-100">
+        <img src="https://images.unsplash.com/photo-1598390527895-672843761d4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwbGFubmVyJTIwam91cm5hbHxlbnwxfHx8fDE3NjAzMTkzMDV8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+             class="card-img-top" alt="">
+        <div class="card-body">
+          <h4 class="card-title">Daily Planner 2025</h4>
+          <p class="card-text">Stay organized with our beautiful planner.</p>
+          <div class="row">
+              <div class="col" style="margin-top: 30px;">
+                 <h6>$24.99</h6>
+              </div>
+              <div class="col"  style="margin-top: 20px;">
+                   <a href="#" class="btn btn-dark ">Add card</a>
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+      <!-- <div style="background-color: blue;height: 300px;">
+
+      </div> -->
+  </div>
+</div>
+</body>
+</html>
